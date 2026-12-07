@@ -1,0 +1,2 @@
+# Optional dependency used only by scripts/seed_dynamodb.py
+boto3>=1.34,<2.0

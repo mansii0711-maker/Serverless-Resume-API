@@ -1,0 +1,569 @@
+{
+  "ServerlessResumeTable": [
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {
+            "S": "SECTION#personal"
+          },
+          "SK": {
+            "S": "DATA"
+          },
+          "section": {
+            "S": "personal"
+          },
+          "data": {
+            "M": {
+              "name": {
+                "S": "Mansi Vasudev Dhuri"
+              },
+              "title": {
+                "S": "B.Sc. Computer Science Student"
+              },
+              "email": {
+                "S": "mansii0711@gmail.com"
+              },
+              "phone": {
+                "S": "+91 7559158957"
+              },
+              "location": {
+                "S": "Virar, Maharashtra, India"
+              },
+              "website": {
+                "S": ""
+              },
+              "linkedin": {
+                "S": ""
+              },
+              "github": {
+                "S": ""
+              },
+              "summary": {
+                "S": "Computer Science student building practical projects in Python, web development, databases, and machine learning. Interested in cloud computing and backend development. This profile is a starter template; replace the contact placeholders and review every skill and project before publishing."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {
+            "S": "SECTION#experience"
+          },
+          "SK": {
+            "S": "DATA"
+          },
+          "section": {
+            "S": "experience"
+          },
+          "data": {
+            "L": []
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {
+            "S": "SECTION#education"
+          },
+          "SK": {
+            "S": "DATA"
+          },
+          "section": {
+            "S": "education"
+          },
+          "data": {
+            "L": [
+              {
+                "M": {
+                  "id": {
+                    "S": "edu-1"
+                  },
+                  "institution": {
+                    "S": "VIVA College of Arts, Commerce & Science"
+                  },
+                  "degree": {
+                    "S": "B.Sc. Computer Science"
+                  },
+                  "location": {
+                    "S": "Virar, Maharashtra, India"
+                  },
+                  "university": {
+                    "S": "University of Mumbai"
+                  },
+                  "startDate": {
+                    "S": ""
+                  },
+                  "endDate": {
+                    "S": ""
+                  },
+                  "gpa": {
+                    "S": ""
+                  },
+                  "honors": {
+                    "S": ""
+                  },
+                  "relevantCourses": {
+                    "L": [
+                      {
+                        "S": "Programming in Python"
+                      },
+                      {
+                        "S": "Java and C++"
+                      },
+                      {
+                        "S": "Database Management Systems"
+                      },
+                      {
+                        "S": "Operating Systems"
+                      },
+                      {
+                        "S": "Computer Science"
+                      }
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {
+            "S": "SECTION#skills"
+          },
+          "SK": {
+            "S": "DATA"
+          },
+          "section": {
+            "S": "skills"
+          },
+          "data": {
+            "M": {
+              "cloudAndServerless": {
+                "L": [
+                  {
+                    "S": "AWS Lambda (learning)"
+                  },
+                  {
+                    "S": "Amazon API Gateway (learning)"
+                  },
+                  {
+                    "S": "Amazon DynamoDB (learning)"
+                  },
+                  {
+                    "S": "AWS CloudFormation (learning)"
+                  }
+                ]
+              },
+              "programmingLanguages": {
+                "L": [
+                  {
+                    "S": "Python"
+                  },
+                  {
+                    "S": "Java (basic)"
+                  },
+                  {
+                    "S": "C++ (basic)"
+                  },
+                  {
+                    "S": "HTML"
+                  }
+                ]
+              },
+              "databasesAndStorage": {
+                "L": [
+                  {
+                    "S": "SQL"
+                  },
+                  {
+                    "S": "MySQL"
+                  }
+                ]
+              },
+              "devopsAndIaC": {
+                "L": [
+                  {
+                    "S": "GitHub"
+                  },
+                  {
+                    "S": "Git"
+                  },
+                  {
+                    "S": "Visual Studio Code"
+                  }
+                ]
+              },
+              "architectureAndPatterns": {
+                "L": [
+                  {
+                    "S": "REST API fundamentals"
+                  },
+                  {
+                    "S": "Database Management Systems"
+                  },
+                  {
+                    "S": "Data preprocessing"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {
+            "S": "SECTION#certifications"
+          },
+          "SK": {
+            "S": "DATA"
+          },
+          "section": {
+            "S": "certifications"
+          },
+          "data": {
+            "L": []
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {
+            "S": "SECTION#projects"
+          },
+          "SK": {
+            "S": "DATA"
+          },
+          "section": {
+            "S": "projects"
+          },
+          "data": {
+            "L": [
+              {
+                "M": {
+                  "title": {
+                    "S": "FixMate - Local Service Booking & Management System"
+                  },
+                  "description": {
+                    "S": "A college project prototype for discovering local service providers, scheduling bookings, managing customer and provider workflows, and handling payment flows. Update this description to match the final features you personally completed."
+                  },
+                  "technologies": {
+                    "L": [
+                      {
+                        "S": "Python"
+                      },
+                      {
+                        "S": "Flask"
+                      },
+                      {
+                        "S": "MySQL"
+                      },
+                      {
+                        "S": "HTML"
+                      },
+                      {
+                        "S": "CSS"
+                      }
+                    ]
+                  },
+                  "link": {
+                    "S": ""
+                  }
+                }
+              },
+              {
+                "M": {
+                  "title": {
+                    "S": "Customer Churn Prediction Pipeline"
+                  },
+                  "description": {
+                    "S": "A supervised machine-learning project using the IBM Telco Customer Churn dataset. Includes data preprocessing, feature engineering, model comparison, cross-validation, and evaluation using ROC-AUC."
+                  },
+                  "technologies": {
+                    "L": [
+                      {
+                        "S": "Python"
+                      },
+                      {
+                        "S": "Pandas"
+                      },
+                      {
+                        "S": "Scikit-learn"
+                      },
+                      {
+                        "S": "FastAPI"
+                      }
+                    ]
+                  },
+                  "link": {
+                    "S": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "PK": {
+            "S": "RESUME"
+          },
+          "SK": {
+            "S": "FULL"
+          },
+          "section": {
+            "S": "all"
+          },
+          "data": {
+            "M": {
+              "personal": {
+                "M": {
+                  "name": {
+                    "S": "Mansi Vasudev Dhuri"
+                  },
+                  "title": {
+                    "S": "B.Sc. Computer Science Student"
+                  },
+                  "email": {
+                    "S": "mansii0711@gmail.com"
+                  },
+                  "phone": {
+                    "S": "+91 7559158957"
+                  },
+                  "location": {
+                    "S": "Virar, Maharashtra, India"
+                  },
+                  "website": {
+                    "S": ""
+                  },
+                  "linkedin": {
+                    "S": ""
+                  },
+                  "github": {
+                    "S": ""
+                  },
+                  "summary": {
+                    "S": "Computer Science student building practical projects in Python, web development, databases, and machine learning. Interested in cloud computing and backend development. This profile is a starter template; replace the contact placeholders and review every skill and project before publishing."
+                  }
+                }
+              },
+              "experience": {
+                "L": []
+              },
+              "education": {
+                "L": [
+                  {
+                    "M": {
+                      "id": {
+                        "S": "edu-1"
+                      },
+                      "institution": {
+                        "S": "VIVA College of Arts, Commerce & Science"
+                      },
+                      "degree": {
+                        "S": "B.Sc. Computer Science"
+                      },
+                      "location": {
+                        "S": "Virar, Maharashtra, India"
+                      },
+                      "university": {
+                        "S": "University of Mumbai"
+                      },
+                      "startDate": {
+                        "S": ""
+                      },
+                      "endDate": {
+                        "S": ""
+                      },
+                      "gpa": {
+                        "S": ""
+                      },
+                      "honors": {
+                        "S": ""
+                      },
+                      "relevantCourses": {
+                        "L": [
+                          {
+                            "S": "Programming in Python"
+                          },
+                          {
+                            "S": "Java and C++"
+                          },
+                          {
+                            "S": "Database Management Systems"
+                          },
+                          {
+                            "S": "Operating Systems"
+                          },
+                          {
+                            "S": "Computer Science"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ]
+              },
+              "skills": {
+                "M": {
+                  "cloudAndServerless": {
+                    "L": [
+                      {
+                        "S": "AWS Lambda (learning)"
+                      },
+                      {
+                        "S": "Amazon API Gateway (learning)"
+                      },
+                      {
+                        "S": "Amazon DynamoDB (learning)"
+                      },
+                      {
+                        "S": "AWS CloudFormation (learning)"
+                      }
+                    ]
+                  },
+                  "programmingLanguages": {
+                    "L": [
+                      {
+                        "S": "Python"
+                      },
+                      {
+                        "S": "Java (basic)"
+                      },
+                      {
+                        "S": "C++ (basic)"
+                      },
+                      {
+                        "S": "HTML"
+                      }
+                    ]
+                  },
+                  "databasesAndStorage": {
+                    "L": [
+                      {
+                        "S": "SQL"
+                      },
+                      {
+                        "S": "MySQL"
+                      }
+                    ]
+                  },
+                  "devopsAndIaC": {
+                    "L": [
+                      {
+                        "S": "GitHub"
+                      },
+                      {
+                        "S": "Git"
+                      },
+                      {
+                        "S": "Visual Studio Code"
+                      }
+                    ]
+                  },
+                  "architectureAndPatterns": {
+                    "L": [
+                      {
+                        "S": "REST API fundamentals"
+                      },
+                      {
+                        "S": "Database Management Systems"
+                      },
+                      {
+                        "S": "Data preprocessing"
+                      }
+                    ]
+                  }
+                }
+              },
+              "certifications": {
+                "L": []
+              },
+              "projects": {
+                "L": [
+                  {
+                    "M": {
+                      "title": {
+                        "S": "FixMate - Local Service Booking & Management System"
+                      },
+                      "description": {
+                        "S": "A college project prototype for discovering local service providers, scheduling bookings, managing customer and provider workflows, and handling payment flows. Update this description to match the final features you personally completed."
+                      },
+                      "technologies": {
+                        "L": [
+                          {
+                            "S": "Python"
+                          },
+                          {
+                            "S": "Flask"
+                          },
+                          {
+                            "S": "MySQL"
+                          },
+                          {
+                            "S": "HTML"
+                          },
+                          {
+                            "S": "CSS"
+                          }
+                        ]
+                      },
+                      "link": {
+                        "S": ""
+                      }
+                    }
+                  },
+                  {
+                    "M": {
+                      "title": {
+                        "S": "Customer Churn Prediction Pipeline"
+                      },
+                      "description": {
+                        "S": "A supervised machine-learning project using the IBM Telco Customer Churn dataset. Includes data preprocessing, feature engineering, model comparison, cross-validation, and evaluation using ROC-AUC."
+                      },
+                      "technologies": {
+                        "L": [
+                          {
+                            "S": "Python"
+                          },
+                          {
+                            "S": "Pandas"
+                          },
+                          {
+                            "S": "Scikit-learn"
+                          },
+                          {
+                            "S": "FastAPI"
+                          }
+                        ]
+                      },
+                      "link": {
+                        "S": ""
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

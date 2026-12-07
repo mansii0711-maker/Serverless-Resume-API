@@ -1,0 +1,88 @@
+{
+  "personal": {
+    "name": "Mansi Vasudev Dhuri",
+    "title": "Third-Year B.Sc. Computer Science Student",
+    "email": "mansii0711@gmail.com",
+    "phone": "+91 7559158957",
+    "location": "Virar, Maharashtra, India",
+    "website": "",
+    "linkedin": "",
+    "github": "",
+    "summary": "Third-year B.Sc. Computer Science student at VIVA College of Arts, Commerce & Science, Virar, with hands-on academic project experience in Python, web development, databases, and machine learning. Interested in building practical software solutions and learning cloud and serverless technologies."
+  },
+  "experience": [],
+  "education": [
+    {
+      "id": "edu-1",
+      "institution": "VIVA College of Arts, Commerce & Science",
+      "degree": "B.Sc. Computer Science",
+      "location": "Virar, Maharashtra, India",
+      "university": "University of Mumbai",
+      "startDate": "",
+      "endDate": "",
+      "gpa": "",
+      "honors": "",
+      "relevantCourses": [
+        "Programming in Python",
+        "Java and C++",
+        "Database Management Systems",
+        "Operating Systems",
+        "Computer Science"
+      ]
+    }
+  ],
+  "skills": {
+    "cloudAndServerless": [
+      "AWS Lambda (learning)",
+      "Amazon API Gateway (learning)",
+      "Amazon DynamoDB (learning)",
+      "AWS CloudFormation (learning)"
+    ],
+    "programmingLanguages": [
+      "Python",
+      "Java (basic)",
+      "C++ (basic)",
+      "HTML"
+    ],
+    "databasesAndStorage": [
+      "SQL",
+      "MySQL"
+    ],
+    "devopsAndIaC": [
+      "GitHub",
+      "Git",
+      "Visual Studio Code"
+    ],
+    "architectureAndPatterns": [
+      "REST API fundamentals",
+      "Database Management Systems",
+      "Data preprocessing"
+    ]
+  },
+  "certifications": [],
+  "projects": [
+    {
+      "title": "FixMate - Local Service Booking & Management System",
+      "description": "A college project prototype for discovering local service providers, scheduling bookings, managing customer and provider workflows, and handling payment flows. Update this description to match the final features you personally completed.",
+      "technologies": [
+        "Python",
+        "Flask",
+        "MySQL",
+        "HTML",
+        "CSS"
+      ],
+      "link": ""
+    },
+    {
+      "title": "Customer Churn Prediction Pipeline",
+      "description": "A supervised machine-learning project using the IBM Telco Customer Churn dataset. Includes data preprocessing, feature engineering, model comparison, cross-validation, and evaluation using ROC-AUC.",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "Scikit-learn",
+        "FastAPI"
+      ],
+      "link": ""
+    }
+  ]
+}
